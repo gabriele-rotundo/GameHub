@@ -1,0 +1,121 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "username": "Nova",
+      "email": "user@gamehub.example",
+      "role": "USER",
+      "avatar": "🚀",
+      "bio": "GameHub demo",
+      "salt": "d7eacbb6-2ec8-4979-8bac-3381daa4a035",
+      "passwordHash": "9c74541b46721c345297e0c1ee08e0636672767dd65acaffbc698883f1c6289b"
+    },
+    {
+      "id": "u2",
+      "username": "Atlas",
+      "email": "admin@gamehub.example",
+      "role": "ADMIN",
+      "avatar": "🎮",
+      "bio": "GameHub demo",
+      "salt": "0c1dc2c1-ea34-4636-81e2-e12ae6824762",
+      "passwordHash": "ac84f6f93c6c6ebe57b7d1c6eb83e243fec3bfabf5224033a57f655aff74f060"
+    }
+  ],
+  "library": [
+    {
+      "userId": "u1",
+      "gameId": "4200",
+      "game": {
+        "id": 4200,
+        "name": "Portal 2",
+        "background_image": null,
+        "released": "2011-04-19",
+        "rating": 4.57,
+        "metacritic": 95
+      },
+      "addedAt": "2026-03-20T14:00:00Z",
+      "status": "Completed",
+      "hours": 14,
+      "rating": 9,
+      "completedOn": "2026-04-03",
+      "id": "u1g0"
+    },
+    {
+      "userId": "u1",
+      "gameId": "3328",
+      "game": {
+        "id": 3328,
+        "name": "The Witcher 3: Wild Hunt",
+        "background_image": null,
+        "released": "2015-05-18",
+        "rating": 4.64,
+        "metacritic": 92
+      },
+      "addedAt": "2026-03-20T14:00:00Z",
+      "status": "Playing",
+      "hours": 23,
+      "rating": null,
+      "completedOn": "",
+      "id": "u1g1"
+    },
+    {
+      "userId": "u2",
+      "gameId": "4200",
+      "game": {
+        "id": 4200,
+        "name": "Portal 2",
+        "background_image": null,
+        "released": "2011-04-19",
+        "rating": 4.57,
+        "metacritic": 95
+      },
+      "addedAt": "2026-03-20T14:00:00Z",
+      "status": "Backlog",
+      "hours": 0,
+      "rating": null,
+      "completedOn": "",
+      "id": "u2g0"
+    }
+  ],
+  "wishlist": [
+    {
+      "userId": "u1",
+      "gameId": "3498",
+      "game": {
+        "id": 3498,
+        "name": "Grand Theft Auto V",
+        "background_image": null,
+        "released": "2013-09-17",
+        "rating": 4.47,
+        "metacritic": 92
+      },
+      "addedAt": "2026-03-20T14:00:00Z",
+      "id": "u1g2"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "gameId": "4200",
+      "userId": "u1",
+      "username": "Nova",
+      "gameName": "Portal 2",
+      "rating": 9,
+      "title": "A clever co-op adventure",
+      "text": "I liked how each puzzle taught me a new trick before asking me to combine it with the previous one.",
+      "createdAt": "2026-04-04T10:00:00Z",
+      "updatedAt": "2026-04-04T10:00:00Z"
+    }
+  ],
+  "games": [
+    {
+      "id": "local1",
+      "name": "Orbit Express",
+      "genre": "Puzzle",
+      "platform": "PC",
+      "released": "2025-03-01",
+      "cover": "",
+      "description": "Route a fleet of cargo ships between small orbital stations before the last supply window closes."
+    }
+  ]
+}
